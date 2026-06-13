@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --nb-black: #323232;
+  --nb-white: #fff;
+  --nb-bg: #e8e8e8;
+  --nb-card: #d3d3d3;
+  --nb-accent: #f5c842;
+  --nb-border: 2px solid var(--nb-black);
+  --nb-shadow: 4px 4px 0px var(--nb-black);
+  --nb-shadow-sm: 2px 2px 0px var(--nb-black);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--nb-bg);
+  color: var(--nb-black);
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
